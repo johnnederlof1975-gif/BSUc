@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Skies Unlimited Capital</title>
+    <style>
+        :root {
+            --primary-blue: #0087ff;
+            --dark-blue: #0b1a30;
+            --text-color: #334155;
+            --light-bg: #f8fafc;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text-color);
+            background-color: var(--light-bg);
+            line-height: 1.6;
+        }
+
+        /* Top Blue Banner matching the logo accent */
+        .top-banner {
+            background-color: var(--primary-blue);
+            height: 12px;
+            width: 100%;
+        }
+
+        header {
+            background-color: var(--white);
+            padding: 2.5rem 2rem;
+            text-align: center;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .logo-container {
+            max-width: 600px;
+            margin: 0auto 1rem auto;
+        }
+
+        .logo-img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .fallback-title {
+            font-size: 2rem;
+            color: var(--dark-blue);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-top: 1rem;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        .hero-text {
+            font-size: 1.25rem;
+            color: var(--dark-blue);
+            font-weight: 500;
+            line-height: 1.7;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            color: var(--dark-blue);
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 60px;
+            height: 2px;
+            background-color: var(--primary-blue);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background-color: var(--white);
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 1.75rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+
+        .card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 0.75rem;
+            font-size: 1.2rem;
+        }
+
+        .methodology-box {
+            background-color: var(--white);
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .split-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 1.5rem;
+        }
+
+        .split-column {
+            background-color: var(--light-bg);
+            padding: 1.5rem;
+            border-radius: 6px;
+            border-left: 4px solid var(--primary-blue);
+        }
+
+        .split-column.human {
+            border-left-color: var(--dark-blue);
+        }
+
+        .split-column h4 {
+            color: var(--dark-blue);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            background-color: var(--dark-blue);
+            color: #94a3b8;
+            padding: 3rem 2rem;
+            text-align: center;
+            margin-top: 5rem;
+        }
+
+        footer a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        footer a:hover {
+            color: var(--primary-blue);
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            margin-top: 1rem;
+            font-weight: 500;
+            transition: background-color 0.2s;
+        }
+
+        .contact-btn:hover {
+            background-color: #0070d2;
+            color: var(--white);
+        }
+
+        @media (max-width: 600px) {
+            main {
+                margin: 1.5rem auto;
+            }
+            .hero-section {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-banner"></div>
+
+    <header>
+        <div class="logo-container">
+            <!-- Looks for the exact image file name in the same directory -->
+            <img src="Logo Blue Skies.jpg" alt="Blue Skies Unlimited Capital" class="logo-img" onerror="this.style.display='none'; document.getElementById('fallback').style.display='block';">
+            <div id="fallback" class="fallback-title" style="display:none;">Blue Skies Unlimited Capital</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <p class="hero-text">
+                Blue Skies Unlimited is a professionally designed framework for investment fund management, wherein operational and analytical management tasks are executed by Artificial Intelligence (AI).
+            </p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Primary Information Challenges</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Time Constraints</h3>
+                    <p>Automating deep market research and data analysis to overcome the limitations of manual evaluation.</p>
+                </div>
+                <div class="card">
+                    <h3>Isolation</h3>
+                    <p>Serving as an intelligent 'sparring partner' for private investors who traditionally operate in isolation.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="methodology-box">
+            <h2 class="section-title">The Hybrid Methodology</h2>
+            <p style="margin-top: 1rem;">The unique intellectual core of this project is the strict separation between management support and execution:</p>
+            
+            <div class="split-container">
+                <div class="split-column">
+                    <h4>AI-Management</h4>
+                    <p>The AI handles data analysis, generates investment theses, and prepares periodic investment letters and communications.</p>
+                </div>
+                <div class="split-column human">
+                    <h4>Human Execution</h4>
+                    <p>Actual investment decisions and technical execution (placing trades) remain the exclusive responsibility of the human manager.</p>
+                </div>
+            </div>
+
+            <p style="margin-top: 1.5rem; font-style: italic; color: var(--dark-blue); font-weight: 500;">
+                Through this approach, the speed of technology is combined with a human moral compass and risk management.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Interested in learning more or discussing insights?</p>
+        <a href="mailto:johnnederlof1975@gmail.com" class="contact-btn">Get in Touch</a>
+        <p style="margin-top: 2rem; font-size: 0.85rem;">&copy; 2026 Blue Skies Unlimited Capital. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
